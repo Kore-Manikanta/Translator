@@ -1,78 +1,56 @@
-# Translator
-🎙️ AI Voice Translator
-This project is a speech-based multilingual translator that listens to your voice, translates it into a target language, and speaks the translated output aloud. It combines speech recognition, language translation, and text-to-speech synthesis to create a seamless voice-to-voice translation experience.
+# AI Voice Translator
 
-🚀 Features:
+## Project Overview
 
-🎤 Voice input using microphone
+AI Voice Translator is a speech-based multilingual translation application developed using Python. The application listens to the user's voice, converts speech into text, translates it into a selected language, and speaks the translated text aloud.
 
-🌐 Real-time translation between 30+ languages
+## Features
 
-🔊 Audio output using Google Text-to-Speech
+- Speech to Text Conversion
+- Multilingual Translation
+- Text to Speech Output
+- Easy-to-use Graphical User Interface (Tkinter)
+- Supports 30+ Languages
 
-🧠 Powered by:
+## Technologies Used
 
-speech_recognition for capturing voice
+- Python
+- Tkinter
+- SpeechRecognition
+- Google Translate API (googletrans)
+- gTTS (Google Text-to-Speech)
+- PyAudio
 
-googletrans for translation
+## Supported Languages
 
-gTTS for speech synthesis
+- English
+- Hindi
+- Telugu
+- Tamil
+- Kannada
+- Malayalam
+- Marathi
+- Bengali
+- French
+- Spanish
+- German
+- Japanese
+- Chinese
+- Korean
+- Russian
+- Arabic
+- And many more
 
-playsound for audio playback
-
-🛠️ Technologies Used
-
-Python 3.x
-
-speech_recognition
-
-googletrans
-
-gTTS
-
-playsound
-
-🌍 Supported Languages
-
-Includes popular languages such as:
-
-English (en), Hindi (hi), Telugu (te), Tamil (ta), Kannada (kn)
-
-French (fr), Spanish (es), German (de), Chinese (zh-cn)
-
-Japanese (ja), Korean (ko), Arabic (ar), Russian (ru)
-
-And many more...
-
-📦 Installation
+## Installation
 
 Clone the repository:
 
-bash
-git clone https://github.com/your-username/ai-voice-translator.git
-cd ai-voice-translator
+```bash
+git clone https://github.com/Kore-Manikanta/Translator.git
+cd Translator
 
-Install dependencies:
+#Install dependencies:
+pip install -r requirements.txt
 
-bash
-pip install speechrecognition googletrans==4.0.0-rc1 gtts playsound
-▶️ How to Run
-bash
-
-python code.py
-
-Choose your input language code (e.g., en for English).
-
-Choose your output language code (e.g., hi for Hindi).
-
-Speak into the microphone.
-
-Hear the translated output spoken aloud.
-
-👤 Author
-
-Manikanta Kore 
-
-B.Tech in Computer Science and Engineering (AI/ML) 
-
-📧 koremanikanta23@gmail.com
+#Run the application:
+python Translator.py
