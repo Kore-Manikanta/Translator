@@ -37,9 +37,10 @@ def start_speaking():
 
     recognizer = sr.Recognizer()
     with sr.Microphone() as source:
+        recognizer.adjust_for_ambient_noise(source, duration=1)
         status_label.config(text="🎤 Listening...")
         root.update()
-        audio = recognizer.listen(source)
+        audio = recognizer.listen(source,timeout=5,phrase_time_limit=8)
 
     try:
         # Speech to text
@@ -59,6 +60,8 @@ def start_speaking():
         output_text_box.config(state="disabled")
 
         # Text to speech (read aloud)
+        status_label.config(text="🔊 Generating Audio...")
+        root.update()
         tts = gTTS(translated.text, lang=output_lang_code)
         audio_file = tempfile.NamedTemporaryFile(delete=False, suffix=".mp3").name
         tts.save(audio_file)
