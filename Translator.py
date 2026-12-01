@@ -51,7 +51,7 @@ def start_speaking():
 
         # Text to speech (read aloud)
         tts = gTTS(translated.text, lang=output_lang_code)
-        audio_file = "output_audio.mp3"
+        audio_file = tempfile.NamedTemporaryFile(delete=False, suffix=".mp3").name
         tts.save(audio_file)
         playsound.playsound(audio_file)
 
@@ -59,7 +59,9 @@ def start_speaking():
         status_label.config(text="Done")
 
     except Exception as e:
-        status_label.config(text=f"Error: {e}")
+        status_label.config(
+            text=f"Error occurred. Check microphone and internet connection.")
+        print(e)
 
 root = tk.Tk()
 root.title("Speech Translator")
